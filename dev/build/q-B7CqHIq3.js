@@ -1,0 +1,1 @@
+import{l as e}from"./q-LaWvoHVq.js";const t=()=>e("section",null,{class:"flex justify-center items-center w-full h-full"},e("code",null,{class:"language-shellscript text-lg md:text-xl xl:text-2xl text-center font-semibold"},'$ The "Live Mode" currently is under development;',3,null),3,"iR_0");export{t as s_j5UmiDsXgnI};
