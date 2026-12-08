@@ -1,0 +1,1 @@
+import{B as e,E as t,M as n,d as r,w as i}from"../chunks/C-DBohIs.js";var a=t(`<section class="svelte-13mcgim"><code class="language-shellscript svelte-13mcgim">$ The "Live Mode" currently is under development;</code></section>`);function o(t){var o=a();r(`13mcgim`,t=>{e(()=>{n.title=`Live Mode - Teachable Machine`})}),i(t,o)}export{o as component};
